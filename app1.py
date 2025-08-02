@@ -9,7 +9,7 @@ if not os.path.exists(UPLOAD_FOLDER):
 
 @app.route("/")
 def index():
-    return render_template("sender_form.html")
+    return render_template("receiver_form.html")
 
 @app.route("/upload", methods=["POST"])
 def upload():
